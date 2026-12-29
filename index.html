@@ -10,12 +10,15 @@
 nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;gap:11px;align-items:center;font-weight:800;letter-spacing:.08em}.mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#a855f7,#5422a8);display:grid;place-items:center;box-shadow:0 0 24px #8b5cf655;font-size:18px}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.btn{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:12px 18px;background:linear-gradient(135deg,#a855f7,#7138d4);font-weight:700;border:1px solid #ffffff20;box-shadow:0 8px 30px #7c3aed30;color:white;font-size:14px}.btn.ghost{background:#ffffff08;box-shadow:none}.hero{text-align:center;padding:92px 0 72px}.pill{display:inline-flex;border:1px solid #8b5cf655;background:#8b5cf616;color:#d8bfff;border-radius:99px;padding:7px 12px;font-size:12px;letter-spacing:.08em}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;margin:22px 0}.gradient{background:linear-gradient(90deg,#fff,#cda9ff 55%,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:650px;margin:0 auto 28px;color:var(--muted);font-size:17px;line-height:1.75}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.section{padding:52px 0}.heading{text-align:center;margin-bottom:30px}.heading h2{font-size:32px;letter-spacing:-.03em;margin:0 0 10px}.heading p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.plan{border:1px solid var(--line);background:linear-gradient(180deg,#171025,#100b19);border-radius:18px;padding:24px}.feature .ico{font-size:25px}.feature h3{margin:16px 0 8px}.feature p{color:var(--muted);line-height:1.65;margin:0;font-size:14px}.plans{grid-template-columns:repeat(2,minmax(0,360px));justify-content:center}.plan h3{margin:0 0 8px}.plan .price{font-size:36px;font-weight:800;margin:16px 0}.price small{font-size:13px;color:var(--muted);font-weight:500}.plan ul{padding-left:20px;color:var(--muted);line-height:2}.plan .btn{width:100%;margin-top:12px}.plan.premium{border-color:#8b5cf688;box-shadow:0 0 35px #8b5cf610}.tag{color:#d8bfff;font-size:11px;letter-spacing:.1em}.cta{text-align:center;border:1px solid #57328a;background:radial-gradient(ellipse at top,#35135b,#130c20);padding:42px;border-radius:22px}.cta h2{font-size:30px;margin:0 0 12px}.cta p{color:var(--muted);margin:0 0 22px}footer{padding:30px 0;margin-top:45px;border-top:1px solid #ffffff12;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .modal-backdrop{display:none;position:fixed;inset:0;background:#05030bd9;z-index:20;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.auth-card{width:min(100%,420px);background:#130d20;border:1px solid #57328a;border-radius:20px;padding:26px;box-shadow:0 25px 90px #000a;position:relative}.auth-card h2{margin:0 0 8px;font-size:26px}.auth-card p{color:var(--muted);font-size:14px;line-height:1.5}.close{position:absolute;right:16px;top:13px;background:none;border:0;color:white;font-size:25px;cursor:pointer}.auth-card label{display:block;font-size:13px;margin:16px 0 7px;color:#e8dcfa}.auth-card input{width:100%;background:#090611;border:1px solid var(--line);border-radius:10px;padding:13px;color:white;font-size:15px;outline:none}.auth-card input:focus{border-color:var(--purple)}.auth-card .btn{width:100%;margin-top:18px}.switch{background:none;border:0;color:#cda9ff;cursor:pointer;padding:12px 0 0;font-size:14px}.message{font-size:13px;min-height:20px;margin-top:12px;color:#d8bfff}.message.error{color:#ff9caa}.account{display:none;align-items:center;gap:10px;color:#d8bfff;font-size:13px}.account.show{display:flex}
 @media(max-width:720px){.navlinks{display:none}.hero{padding:68px 0 48px}.grid{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.section{padding:38px 0}.cta{padding:28px 20px}.account{font-size:11px}}
+
+.dashboard{display:none;padding:44px 0 60px}.dashboard.show{display:block}.dash-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:24px}.dash-top h2{font-size:30px;margin:0 0 6px}.dash-top p{color:var(--muted);margin:0}.dash-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px}.stat,.project-card,.create-card{border:1px solid var(--line);background:linear-gradient(180deg,#171025,#100b19);border-radius:16px;padding:20px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:25px;margin-top:8px}.dash-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 14px}.dash-heading h3{margin:0;font-size:20px}.project-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.project-card h4{margin:0 0 8px;font-size:17px}.project-card p{color:var(--muted);font-size:13px;line-height:1.5}.project-meta{display:flex;justify-content:space-between;gap:10px;color:#cdb8e9;font-size:12px}.empty{border:1px dashed #57328a;border-radius:16px;padding:30px;text-align:center;color:var(--muted)}.create-card{display:none;margin:16px 0}.create-card.show{display:block}.create-card label{display:block;font-size:13px;margin:13px 0 6px}.create-card input,.create-card select{width:100%;background:#090611;border:1px solid var(--line);border-radius:10px;padding:12px;color:white}.create-card .btn{margin-top:16px}.dash-note{color:var(--muted);font-size:12px;line-height:1.5;margin-top:18px}
+@media(max-width:720px){.dash-stats{grid-template-columns:1fr}.project-list{grid-template-columns:1fr}.dashboard{padding-top:30px}}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.min.js"></script>
 </head>
 <body>
 <div class="wrap">
-<nav><a class="brand" href="#"><span class="mark">✦</span> SHADOW GARDEN</a><div class="navlinks"><a href="#features">Features</a><a href="#plans">Plans</a><a href="#about">About</a></div><div style="display:flex;gap:9px;align-items:center"><span class="account" id="accountArea"><span id="accountEmail"></span><button class="btn ghost" id="logoutBtn" type="button">Log out</button></span><button class="btn ghost" id="openAuth" type="button">Log in / Sign up</button></div></nav>
+<nav><a class="brand" href="#"><span class="mark">✦</span> SHADOW GARDEN</a><div class="navlinks"><a href="#features">Features</a><a href="#plans">Plans</a><a href="#about">About</a></div><div style="display:flex;gap:9px;align-items:center"><span class="account" id="accountArea"><button class="btn ghost" id="dashboardBtn" type="button">Dashboard</button><span id="accountEmail"></span><button class="btn ghost" id="logoutBtn" type="button">Log out</button></span><button class="btn ghost" id="openAuth" type="button">Log in / Sign up</button></div></nav>
 <main>
 <section class="hero"><span class="pill">✦ YOUR NEXT-GEN CLOUD PLATFORM</span><h1>Host without limits.<br><span class="gradient">Grow in the shadows.</span></h1><p>One home for your Discord bots, apps, and websites. Simple deployment, powerful tools, and plans built for creators.</p><div class="actions"><button class="btn" id="heroSignup" type="button">Create your account →</button><a class="btn ghost" href="#features">Discover Platform</a></div></section>
 <section class="section" id="features"><div class="heading"><h2>Everything you need to launch</h2><p>Powerful essentials, wrapped in a clean dashboard experience.</p></div><div class="grid">
@@ -31,7 +34,15 @@ nav{height:78px;display:flex;align-items:center;justify-content:space-between;bo
 <article class="plan premium"><span class="tag">✦ PREMIUM</span><h3>Premium Plan</h3><div class="price">Coming soon</div><ul><li>Higher resource limits</li><li>Advanced project controls</li><li>Priority support</li><li>Pricing to be announced</li></ul><button class="btn" type="button" id="premiumSignup">Join the waitlist</button></article>
 </div></section>
 <section class="section" id="about"><div class="cta"><h2>Enter the Shadow Garden.</h2><p>We’re building a smarter home for your projects. More features are coming soon.</p><a class="btn" href="https://github.com/bankuser421-arch/Shadow-garden-">View GitHub Repository ↗</a></div></section>
-</main>
+
+<section class="dashboard" id="dashboard">
+  <div class="dash-top"><div><h2>Your Dashboard</h2><p>Manage your Shadow Garden workspace.</p></div><button class="btn" id="newProjectBtn" type="button">+ Create Project</button></div>
+  <div class="dash-stats"><div class="stat"><small>Account</small><strong>Active</strong></div><div class="stat"><small>Total projects</small><strong id="projectCount">0</strong></div><div class="stat"><small>Hosting status</small><strong>Not connected</strong></div></div>
+  <div class="dash-heading"><h3>Your Projects</h3></div>
+  <div class="create-card" id="createProjectCard"><h3 style="margin:0">Create a project</h3><p style="color:var(--muted);font-size:13px">Add a project to your dashboard.</p><form id="projectForm"><label for="projectName">Project name</label><input id="projectName" maxlength="50" required placeholder="My Discord Bot"><label for="projectType">Project type</label><select id="projectType"><option>Discord Bot</option><option>Website</option><option>Node.js App</option><option>Python App</option><option>Other</option></select><button class="btn" type="submit">Add project</button><button class="btn ghost" id="cancelProject" type="button" style="margin-left:8px">Cancel</button></form></div>
+  <div class="project-list" id="projectList"></div>
+  <p class="dash-note">Project entries are currently saved in this browser only. They are not yet synced to your account database, and creating an entry does not start a hosting service. Cloud deployment will be connected in a later step.</p>
+</section></main>
 <footer><span>© 2026 Shadow Garden. Built for creators.</span><span>Cloud platform concept · Black & purple</span></footer>
 </div>
 <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><section class="auth-card"><button class="close" id="closeAuth" aria-label="Close" type="button">×</button><h2 id="authTitle">Welcome to Shadow Garden</h2><p id="authSubtitle">Log in or create your account to get started.</p><form id="authForm"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com" required><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters" required><button class="btn" id="submitAuth" type="submit">Log in</button></form><button class="switch" id="switchAuth" type="button">New here? Create an account</button><div class="message" id="authMessage" role="status" aria-live="polite"></div></section></div>
@@ -101,10 +112,61 @@ nav{height:78px;display:flex;align-items:center;justify-content:space-between;bo
       submit.disabled = false;
     }
   });
+
+  const dashboard = document.getElementById('dashboard');
+  const landingSections = [...document.querySelectorAll('main > .hero, main > .section')];
+  function getProjects() {
+    try { return JSON.parse(localStorage.getItem('sg_projects_' + currentUser.id) || '[]'); }
+    catch (_) { return []; }
+  }
+  let currentUser = null;
+  function renderProjects() {
+    if (!currentUser) return;
+    const projects = getProjects();
+    document.getElementById('projectCount').textContent = projects.length;
+    const list = document.getElementById('projectList');
+    if (!projects.length) {
+      list.innerHTML = '<div class="empty" style="grid-column:1/-1"><h3>No projects yet</h3><p>Create your first project to see it here.</p></div>';
+      return;
+    }
+    list.innerHTML = projects.map(p => '<article class="project-card"><div class="project-meta"><span>' + escapeText(p.type) + '</span><span>Draft</span></div><h4>' + escapeText(p.name) + '</h4><p>Created ' + new Date(p.createdAt).toLocaleDateString() + '</p><div class="project-meta"><span>Hosting not connected</span><button type="button" data-delete="' + p.id + '" style="background:none;border:0;color:#ff9caa;cursor:pointer">Delete</button></div></article>').join('');
+  }
+  function escapeText(value) {
+    return String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  }
+  document.getElementById('dashboardBtn').addEventListener('click', () => {
+    dashboard.classList.add('show');
+    landingSections.forEach(el => el.style.display = 'none');
+    renderProjects();
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  document.getElementById('newProjectBtn').addEventListener('click', () => document.getElementById('createProjectCard').classList.add('show'));
+  document.getElementById('cancelProject').addEventListener('click', () => document.getElementById('createProjectCard').classList.remove('show'));
+  document.getElementById('projectForm').addEventListener('submit', e => {
+    e.preventDefault();
+    if (!currentUser) return;
+    const projects = getProjects();
+    projects.unshift({id: Date.now().toString(36),name:document.getElementById('projectName').value.trim(),type:document.getElementById('projectType').value,createdAt:new Date().toISOString()});
+    localStorage.setItem('sg_projects_' + currentUser.id, JSON.stringify(projects));
+    e.target.reset();
+    document.getElementById('createProjectCard').classList.remove('show');
+    renderProjects();
+  });
+  document.getElementById('projectList').addEventListener('click', e => {
+    const id = e.target.getAttribute('data-delete');
+    if (!id || !currentUser) return;
+    localStorage.setItem('sg_projects_' + currentUser.id, JSON.stringify(getProjects().filter(p => p.id !== id)));
+    renderProjects();
+  });
+
   function showUser(user) {
+    currentUser = user || null;
     const area = document.getElementById('accountArea');
     document.getElementById('accountEmail').textContent = user.email || 'Signed in';
     area.classList.toggle('show', !!user);
+    document.getElementById('dashboardBtn').style.display = user ? 'inline-flex' : 'none';
+    if (!user) { dashboard.classList.remove('show'); landingSections.forEach(el => el.style.display = ''); }
+    else { renderProjects(); }
     document.getElementById('openAuth').style.display = user ? 'none' : 'inline-flex';
     document.getElementById('heroSignup').style.display = user ? 'none' : 'inline-flex';
     document.getElementById('freeSignup').style.display = user ? 'none' : 'inline-flex';
