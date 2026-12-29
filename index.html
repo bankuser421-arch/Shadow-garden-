@@ -7,31 +7,117 @@
 <style>
 :root{--bg:#090611;--panel:#120d20;--purple:#9b5cff;--pink:#d15cff;--muted:#a9a0ba;--line:#302044;--white:#f7f2ff}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#32145a 0,transparent 42%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 24px}
-nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;gap:11px;align-items:center;font-weight:800;letter-spacing:.08em}.mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#a855f7,#5422a8);display:grid;place-items:center;box-shadow:0 0 24px #8b5cf655;font-size:18px}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:12px 18px;background:linear-gradient(135deg,#a855f7,#7138d4);font-weight:700;border:1px solid #ffffff20;box-shadow:0 8px 30px #7c3aed30}.btn.ghost{background:#ffffff08;box-shadow:none}
-.hero{text-align:center;padding:92px 0 72px}.pill{display:inline-flex;border:1px solid #8b5cf655;background:#8b5cf616;color:#d8bfff;border-radius:99px;padding:7px 12px;font-size:12px;letter-spacing:.08em}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;margin:22px 0}.gradient{background:linear-gradient(90deg,#fff,#cda9ff 55%,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:650px;margin:0 auto 28px;color:var(--muted);font-size:17px;line-height:1.75}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.section{padding:52px 0}.heading{text-align:center;margin-bottom:30px}.heading h2{font-size:32px;letter-spacing:-.03em;margin:0 0 10px}.heading p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.plan{border:1px solid var(--line);background:linear-gradient(180deg,#171025,#100b19);border-radius:18px;padding:24px}.feature .ico{font-size:25px}.feature h3{margin:16px 0 8px}.feature p{color:var(--muted);line-height:1.65;margin:0;font-size:14px}.plans{grid-template-columns:repeat(2,minmax(0,360px));justify-content:center}.plan h3{margin:0 0 8px}.plan .price{font-size:36px;font-weight:800;margin:16px 0}.price small{font-size:13px;color:var(--muted);font-weight:500}.plan ul{padding-left:20px;color:var(--muted);line-height:2}.plan .btn{width:100%;margin-top:12px}.plan.premium{border-color:#8b5cf688;box-shadow:0 0 35px #8b5cf610}.tag{color:#d8bfff;font-size:11px;letter-spacing:.1em}.cta{text-align:center;border:1px solid #57328a;background:radial-gradient(ellipse at top,#35135b,#130c20);padding:42px;border-radius:22px}.cta h2{font-size:30px;margin:0 0 12px}.cta p{color:var(--muted);margin:0 0 22px}footer{padding:30px 0;margin-top:45px;border-top:1px solid #ffffff12;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:720px){.navlinks{display:none}.hero{padding:68px 0 48px}.grid{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.section{padding:38px 0}.cta{padding:28px 20px}}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;gap:11px;align-items:center;font-weight:800;letter-spacing:.08em}.mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#a855f7,#5422a8);display:grid;place-items:center;box-shadow:0 0 24px #8b5cf655;font-size:18px}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.btn{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:12px 18px;background:linear-gradient(135deg,#a855f7,#7138d4);font-weight:700;border:1px solid #ffffff20;box-shadow:0 8px 30px #7c3aed30;color:white;font-size:14px}.btn.ghost{background:#ffffff08;box-shadow:none}.hero{text-align:center;padding:92px 0 72px}.pill{display:inline-flex;border:1px solid #8b5cf655;background:#8b5cf616;color:#d8bfff;border-radius:99px;padding:7px 12px;font-size:12px;letter-spacing:.08em}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;margin:22px 0}.gradient{background:linear-gradient(90deg,#fff,#cda9ff 55%,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:650px;margin:0 auto 28px;color:var(--muted);font-size:17px;line-height:1.75}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.section{padding:52px 0}.heading{text-align:center;margin-bottom:30px}.heading h2{font-size:32px;letter-spacing:-.03em;margin:0 0 10px}.heading p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.plan{border:1px solid var(--line);background:linear-gradient(180deg,#171025,#100b19);border-radius:18px;padding:24px}.feature .ico{font-size:25px}.feature h3{margin:16px 0 8px}.feature p{color:var(--muted);line-height:1.65;margin:0;font-size:14px}.plans{grid-template-columns:repeat(2,minmax(0,360px));justify-content:center}.plan h3{margin:0 0 8px}.plan .price{font-size:36px;font-weight:800;margin:16px 0}.price small{font-size:13px;color:var(--muted);font-weight:500}.plan ul{padding-left:20px;color:var(--muted);line-height:2}.plan .btn{width:100%;margin-top:12px}.plan.premium{border-color:#8b5cf688;box-shadow:0 0 35px #8b5cf610}.tag{color:#d8bfff;font-size:11px;letter-spacing:.1em}.cta{text-align:center;border:1px solid #57328a;background:radial-gradient(ellipse at top,#35135b,#130c20);padding:42px;border-radius:22px}.cta h2{font-size:30px;margin:0 0 12px}.cta p{color:var(--muted);margin:0 0 22px}footer{padding:30px 0;margin-top:45px;border-top:1px solid #ffffff12;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.modal-backdrop{display:none;position:fixed;inset:0;background:#05030bd9;z-index:20;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.auth-card{width:min(100%,420px);background:#130d20;border:1px solid #57328a;border-radius:20px;padding:26px;box-shadow:0 25px 90px #000a;position:relative}.auth-card h2{margin:0 0 8px;font-size:26px}.auth-card p{color:var(--muted);font-size:14px;line-height:1.5}.close{position:absolute;right:16px;top:13px;background:none;border:0;color:white;font-size:25px;cursor:pointer}.auth-card label{display:block;font-size:13px;margin:16px 0 7px;color:#e8dcfa}.auth-card input{width:100%;background:#090611;border:1px solid var(--line);border-radius:10px;padding:13px;color:white;font-size:15px;outline:none}.auth-card input:focus{border-color:var(--purple)}.auth-card .btn{width:100%;margin-top:18px}.switch{background:none;border:0;color:#cda9ff;cursor:pointer;padding:12px 0 0;font-size:14px}.message{font-size:13px;min-height:20px;margin-top:12px;color:#d8bfff}.message.error{color:#ff9caa}.account{display:none;align-items:center;gap:10px;color:#d8bfff;font-size:13px}.account.show{display:flex}
+@media(max-width:720px){.navlinks{display:none}.hero{padding:68px 0 48px}.grid{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.section{padding:38px 0}.cta{padding:28px 20px}.account{font-size:11px}}
 </style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.min.js"></script>
 </head>
 <body>
 <div class="wrap">
-<nav><a class="brand" href="#"><span class="mark">✦</span> SHADOW GARDEN</a><div class="navlinks"><a href="#features">Features</a><a href="#plans">Plans</a><a href="#about">About</a></div><a class="btn ghost" href="#plans">Get Started ↗</a></nav>
+<nav><a class="brand" href="#"><span class="mark">✦</span> SHADOW GARDEN</a><div class="navlinks"><a href="#features">Features</a><a href="#plans">Plans</a><a href="#about">About</a></div><div style="display:flex;gap:9px;align-items:center"><span class="account" id="accountArea"><span id="accountEmail"></span><button class="btn ghost" id="logoutBtn" type="button">Log out</button></span><button class="btn ghost" id="openAuth" type="button">Log in / Sign up</button></div></nav>
 <main>
-<section class="hero"><span class="pill">✦ YOUR NEXT-GEN CLOUD PLATFORM</span><h1>Host without limits.<br><span class="gradient">Grow in the shadows.</span></h1><p>One home for your Discord bots, apps, and websites. Simple deployment, powerful tools, and plans built for creators.</p><div class="actions"><a class="btn" href="#plans">Explore Hosting →</a><a class="btn ghost" href="#features">Discover Platform</a></div></section>
+<section class="hero"><span class="pill">✦ YOUR NEXT-GEN CLOUD PLATFORM</span><h1>Host without limits.<br><span class="gradient">Grow in the shadows.</span></h1><p>One home for your Discord bots, apps, and websites. Simple deployment, powerful tools, and plans built for creators.</p><div class="actions"><button class="btn" id="heroSignup" type="button">Create your account →</button><a class="btn ghost" href="#features">Discover Platform</a></div></section>
 <section class="section" id="features"><div class="heading"><h2>Everything you need to launch</h2><p>Powerful essentials, wrapped in a clean dashboard experience.</p></div><div class="grid">
 <article class="feature"><div class="ico">⚡</div><h3>Easy Deployment</h3><p>Connect a GitHub repository and prepare your project for deployment with a streamlined workflow.</p></article>
 <article class="feature"><div class="ico">🤖</div><h3>Bot & App Hosting</h3><p>A platform vision for Discord bots, Node.js and Python apps, with room to scale.</p></article>
 <article class="feature"><div class="ico">📊</div><h3>Control Dashboard</h3><p>Keep project status, logs, and management tools together in one place.</p></article>
-<article class="feature"><div class="ico">🔐</div><h3>Account-ready</h3><p>A foundation for secure user accounts and personalized hosting spaces.</p></article>
+<article class="feature"><div class="ico">🔐</div><h3>Secure Accounts</h3><p>Create an account with email and password to get ready for your personal hosting space.</p></article>
 <article class="feature"><div class="ico">🌐</div><h3>Website Hosting</h3><p>Launch modern websites with a clean deployment experience.</p></article>
 <article class="feature"><div class="ico">💜</div><h3>Free & Premium</h3><p>Start with a free tier and explore upgraded plans as your projects grow.</p></article>
 </div></section>
 <section class="section" id="plans"><div class="heading"><h2>Choose your power</h2><p>Plan previews — checkout and hosting automation are not active yet.</p></div><div class="grid plans">
-<article class="plan"><span class="tag">STARTER</span><h3>Free Plan</h3><div class="price">₹0 <small>/ month</small></div><ul><li>Starter website deployment</li><li>GitHub project connection concept</li><li>Community support</li><li>Limited resources (to be configured)</li></ul><a class="btn ghost" href="#about">Get Started</a></article>
-<article class="plan premium"><span class="tag">✦ PREMIUM</span><h3>Premium Plan</h3><div class="price">Coming soon</div><ul><li>Higher resource limits</li><li>Advanced project controls</li><li>Priority support</li><li>Pricing to be announced</li></ul><a class="btn" href="#about">Join the waitlist</a></article>
+<article class="plan"><span class="tag">STARTER</span><h3>Free Plan</h3><div class="price">₹0 <small>/ month</small></div><ul><li>Starter website deployment</li><li>GitHub project connection concept</li><li>Community support</li><li>Limited resources (to be configured)</li></ul><button class="btn ghost" type="button" id="freeSignup">Create free account</button></article>
+<article class="plan premium"><span class="tag">✦ PREMIUM</span><h3>Premium Plan</h3><div class="price">Coming soon</div><ul><li>Higher resource limits</li><li>Advanced project controls</li><li>Priority support</li><li>Pricing to be announced</li></ul><button class="btn" type="button" id="premiumSignup">Join the waitlist</button></article>
 </div></section>
 <section class="section" id="about"><div class="cta"><h2>Enter the Shadow Garden.</h2><p>We’re building a smarter home for your projects. More features are coming soon.</p><a class="btn" href="https://github.com/bankuser421-arch/Shadow-garden-">View GitHub Repository ↗</a></div></section>
 </main>
 <footer><span>© 2026 Shadow Garden. Built for creators.</span><span>Cloud platform concept · Black & purple</span></footer>
 </div>
+<div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><section class="auth-card"><button class="close" id="closeAuth" aria-label="Close" type="button">×</button><h2 id="authTitle">Welcome to Shadow Garden</h2><p id="authSubtitle">Log in or create your account to get started.</p><form id="authForm"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com" required><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters" required><button class="btn" id="submitAuth" type="submit">Log in</button></form><button class="switch" id="switchAuth" type="button">New here? Create an account</button><div class="message" id="authMessage" role="status" aria-live="polite"></div></section></div>
+<script>
+(() => {
+  const SUPABASE_URL = 'https://lkbghdoeenouayvhxlcl.supabase.co';
+  const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_WxMpjBJiuFbil9HG4vWEFw_1IXpR5ek';
+  const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+  const modal = document.getElementById('authModal');
+  const form = document.getElementById('authForm');
+  const emailInput = document.getElementById('email');
+  const passwordInput = document.getElementById('password');
+  const submit = document.getElementById('submitAuth');
+  const message = document.getElementById('authMessage');
+  const switchButton = document.getElementById('switchAuth');
+  const title = document.getElementById('authTitle');
+  const subtitle = document.getElementById('authSubtitle');
+  const open = () => { modal.classList.add('open'); message.textContent=''; message.className='message'; };
+  const close = () => modal.classList.remove('open');
+  let mode = 'login';
+  function setMode(next) {
+    mode = next;
+    title.textContent = mode === 'login' ? 'Welcome back' : 'Create your account';
+    subtitle.textContent = mode === 'login' ? 'Log in to your Shadow Garden account.' : 'Sign up with your email and a password.';
+    submit.textContent = mode === 'login' ? 'Log in' : 'Create account';
+    switchButton.textContent = mode === 'login' ? 'New here? Create an account' : 'Already have an account? Log in';
+    passwordInput.autocomplete = mode === 'login' ? 'current-password' : 'new-password';
+    message.textContent = '';
+    message.className = 'message';
+  }
+  document.getElementById('openAuth').addEventListener('click', () => { setMode('login'); open(); });
+  document.getElementById('heroSignup').addEventListener('click', () => { setMode('signup'); open(); });
+  document.getElementById('freeSignup').addEventListener('click', () => { setMode('signup'); open(); });
+  document.getElementById('premiumSignup').addEventListener('click', () => { setMode('signup'); open(); });
+  document.getElementById('closeAuth').addEventListener('click', close);
+  modal.addEventListener('click', e => { if (e.target === modal) close(); });
+  switchButton.addEventListener('click', () => setMode(mode === 'login' ? 'signup' : 'login'));
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    message.textContent = 'Please wait…';
+    message.className = 'message';
+    submit.disabled = true;
+    try {
+      const email = emailInput.value.trim();
+      const password = passwordInput.value;
+      if (mode === 'signup') {
+        const { data, error } = await client.auth.signUp({
+          email, password,
+          options: { emailRedirectTo: window.location.origin + '/' }
+        });
+        if (error) throw error;
+        if (data.session) {
+          message.textContent = 'Account created and you are signed in.';
+        } else {
+          message.textContent = 'Account created. Check your email and confirm your address before logging in.';
+        }
+      } else {
+        const { error } = await client.auth.signInWithPassword({ email, password });
+        if (error) throw error;
+        message.textContent = 'Login successful.';
+        close();
+      }
+    } catch (err) {
+      message.textContent = err.message || 'Something went wrong. Please try again.';
+      message.className = 'message error';
+    } finally {
+      submit.disabled = false;
+    }
+  });
+  function showUser(user) {
+    const area = document.getElementById('accountArea');
+    document.getElementById('accountEmail').textContent = user.email || 'Signed in';
+    area.classList.toggle('show', !!user);
+    document.getElementById('openAuth').style.display = user ? 'none' : 'inline-flex';
+  }
+  client.auth.getSession().then(({ data }) => showUser(data.session?.user || null));
+  client.auth.onAuthStateChange((_event, session) => showUser(session?.user || null));
+  document.getElementById('logoutBtn').addEventListener('click', async () => {
+    const { error } = await client.auth.signOut();
+    if (error) {
+      alert(error.message);
+      return;
+    }
+    showUser(null);
+  });
+})();
+</script>
 </body>
 </html>
