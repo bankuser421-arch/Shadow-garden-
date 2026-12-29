@@ -106,6 +106,9 @@ nav{height:78px;display:flex;align-items:center;justify-content:space-between;bo
     document.getElementById('accountEmail').textContent = user.email || 'Signed in';
     area.classList.toggle('show', !!user);
     document.getElementById('openAuth').style.display = user ? 'none' : 'inline-flex';
+    document.getElementById('heroSignup').style.display = user ? 'none' : 'inline-flex';
+    document.getElementById('freeSignup').style.display = user ? 'none' : 'inline-flex';
+    document.getElementById('premiumSignup').style.display = user ? 'none' : 'inline-flex';
   }
   client.auth.getSession().then(({ data }) => showUser(data.session?.user || null));
   client.auth.onAuthStateChange((_event, session) => showUser(session?.user || null));
